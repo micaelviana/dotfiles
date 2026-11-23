@@ -22,8 +22,14 @@ vim.api.nvim_create_autocmd({ "BufRead", "BufEnter" }, {
 vim.api.nvim_create_autocmd("BufWritePre", {
 	group = vim.api.nvim_create_augroup("auto_create_dir", { clear = true }),
 	callback = function(event)
-		local file = vim.uv.fs_realpath(event.match) or event.match
-		vim.fn.mkdir(vim.fn.fnamemodify(file, ":p:h"), "p")
+		-- Oil buffers are virtual (oil:///path/to/dir), not real files.
+		-- Skip them so Oil doesn't create a directory named "oil:" in the cwd.
+		if vim.bo[event.buf].filetype == "oil" or event.match:match("^%a[%w+.-]*://") then
+			return
+		end
+
+		local file = vim.fn.fnamemodify(event.match, ":p")
+		vim.fn.mkdir(vim.fn.fnamemodify(file, ":h"), "p")
 		local backup = vim.fn.fnamemodify(file, ":p:~:h")
 		backup = backup:gsub("[/\\]", "%%")
 		vim.go.backupext = backup
