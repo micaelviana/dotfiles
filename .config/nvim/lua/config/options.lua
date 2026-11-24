@@ -34,7 +34,7 @@ vim.o.breakindent = true
 -- Save undo history
 vim.o.undofile = true
 
--- Remove the 'I' flag to show the intro screen
+-- Remove the 'I' flag to show the intro screen, necessary because the use use of the oil plugin direct from the shell
 vim.opt.shortmess:remove("I")
 
 -- Clear highlights on search when pressing <Esc> in normal mode
