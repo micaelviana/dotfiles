@@ -234,4 +234,4 @@ keyset("n", "<leader>ya", function()
 	vim.notify("Yanked: " .. path, vim.log.levels.INFO)
 end, { desc = "Yank absolute path" })
 
-keyset("v", "<leader>cc", copy_as_codeblock, { desc = "Copy as codeblock" })
+keyset("v", "<leader>yb", copy_as_codeblock, { desc = "Copy as codeblock" })
