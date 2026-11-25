@@ -76,7 +76,7 @@ return {
 					--Show diagnostics
 					map(
 						"<space>d",
-						require("fzf-lua").diagnostics_document,
+						require("fzf-lua").diagnostics_workspace,
 						"Show diagnostics from the current document"
 					)
 					-- Focus current diagnostic
