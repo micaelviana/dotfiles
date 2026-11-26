@@ -44,7 +44,6 @@ zinit light michel-kraemer/zsh-patina
 
 ### End of Zinit's installer chunk
 
-
 # Evals
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 eval "$(zoxide init zsh)"
