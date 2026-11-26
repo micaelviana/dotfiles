@@ -51,7 +51,7 @@ return {
 			desc = "Delete All Buffers",
 		},
 		{
-			"<leader>l",
+			"<leader>gg",
 			function()
 				Snacks.lazygit()
 			end,
