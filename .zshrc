@@ -29,6 +29,7 @@ zinit light-mode for \
 #functions is required by termsupport.zsh
 zinit depth"1" light-mode for \
   zsh-users/zsh-history-substring-search \
+  zsh-users/zsh-autosuggestions \
   wfxr/forgit \
   OMZL::clipboard.zsh \
   OMZL::functions.zsh \
@@ -36,10 +37,6 @@ zinit depth"1" light-mode for \
   OMZP::copyfile \
   OMZP::nvm \
   romkatv/powerlevel10k
-
-#Deja zsh to replace zsh autossuggestions
-zinit ice wait"0" lucid depth=1 pick"deja.plugin.zsh"
-zinit light Giammarco-Ferranti/deja
 
 # Zsh patina
 zinit ice as"program" from"gh-r" pick"zsh-patina-*/zsh-patina" atload'eval "$(zsh-patina activate)" && eval "$(zsh-patina completion)"'
@@ -67,7 +64,13 @@ bindkey '\e[Z' reverse-menu-complete
 zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}' 'r:|=*' 'l:|=* r:|=*' 
 zstyle ':completion:*' menu select
 zstyle ':completion:*:default' list-colors ${(s.:.)LS_COLORS}
-autoload -Uz compinit && compinit #enables autocompletion
+
+# add completion directory to fpath for the user
+fpath=(~/.config/shell_completions $fpath)
+
+# Load zsh completions
+autoload -Uz compinit && compinit -u #enables autocompletion
+
 zstyle ':completion:*' special-dirs false
 _comp_options+=(globdots) # With hidden files
 
