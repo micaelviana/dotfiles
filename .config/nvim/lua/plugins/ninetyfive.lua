@@ -1,5 +1,6 @@
 return {
 	"numerataz/ninetyfive.nvim",
+	enabled = vim.env.NINETYFIVE_ENABLED == "true",
 	version = "*",
 	opts = {
 		mappings = {
