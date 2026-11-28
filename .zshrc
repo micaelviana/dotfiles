@@ -238,8 +238,5 @@ if command -v eza &> /dev/null; then
   alias lt='eza --tree --icons --classify=auto'
 fi
 
-#Only on WSL, without this, the Wezterm cannot open the split in the current domain
-[ -f ~/wezterm.sh ] && source ~/wezterm.sh
-
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
