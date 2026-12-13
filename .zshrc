@@ -240,3 +240,8 @@ fi
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+# Usa o keymap emacs explicitamente. Sem isso, um EDITOR/VISUAL herdado que
+# contenha "vi" (ex.: nvim) faz o zsh iniciar em modo vi, onde ^K é
+# self-insert em vez de kill-line (e outros atalhos emacs deixam de funcionar).
+bindkey -e
