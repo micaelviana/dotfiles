@@ -82,7 +82,14 @@ setopt HIST_IGNORE_SPACE # Don't save when prefixed with space
 setopt HIST_IGNORE_DUPS  # Don't save duplicate lines
 setopt SHARE_HISTORY      # Share history between sessions
 
-# Bindings 
+# Bindings
+# O zsh entra em modo vi quando EDITOR/VISUAL contém "vi" (ex.: nvim). Por isso
+# selecionamos o keymap emacs explicitamente. ATENÇÃO: `bindkey -e` reseta a
+# main keymap para os padrões do emacs, então ele precisa vir ANTES dos
+# bindkeys personalizados — se ficar no fim do arquivo, apaga todos eles
+# (Ctrl+Left/Right, Ctrl+Backspace, Home/End, Delete, ^X^E, ^O, ^G...).
+bindkey -e
+
 bindkey '^[[1;5D' backward-word     # Ctrl+Left
 bindkey '^[[1;5C' forward-word      # Ctrl+Right
 
@@ -268,7 +275,3 @@ fi
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-# Usa o keymap emacs explicitamente. Sem isso, um EDITOR/VISUAL herdado que
-# contenha "vi" (ex.: nvim) faz o zsh iniciar em modo vi, onde ^K é
-# self-insert em vez de kill-line (e outros atalhos emacs deixam de funcionar).
-bindkey -e
