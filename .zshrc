@@ -155,6 +155,33 @@ command -v trash-put &> /dev/null && alias rm='trash-put'
 alias lastmod='find . -type f -not -path "*/\.*" -exec ls -lt {} +'
 alias t='exit'
 alias cpf='copyfile'
+
+# Aliases de sufixo (suffix aliases): abrem o arquivo no nvim ao digitar o
+# nome com a extensão, ex.: `README.md`, `main.py`, `app.ts`, `config.json`.
+# Listar os ativos: `alias -s` | Remover: `unalias -s <ext>` (ex.: `unalias -s sh`)
+# Obs.: `./script.sh` continua executando o script; `script.sh` abre no nvim.
+# Grupos: texto/docs, web/estilos/templates, config/dados, Python,
+# TypeScript/JavaScript, Go, Lua/Vim, shells e outras linguagens.
+for _nvim_ext in \
+  txt md markdown mdx rst org tex bib log bak \
+  css scss sass less styl \
+  html htm xhtml xml svg \
+  vue svelte astro ejs hbs pug twig jinja j2 tmpl gotmpl \
+  json jsonc json5 yaml yml toml ini conf cfg env csv tsv sql \
+  editorconfig gitignore gitattributes gitconfig dockerignore vimrc zshrc \
+  py pyi pyw \
+  ts tsx js jsx mjs cjs \
+  go mod work \
+  lua vim \
+  sh bash zsh fish \
+  rb php pl pm c h cc cpp cxx hpp hh rs java kt kts scala swift cs fs \
+  ex exs erl hrl hs ml mli clj cljs cljc edn r jl dart zig nim asm s \
+  tf tfvars hcl \
+; do
+  alias -s "$_nvim_ext=nvim"
+done
+unset _nvim_ext
+
 #git
 alias g="git"
 alias gc="git clone --recurse-submodules"
