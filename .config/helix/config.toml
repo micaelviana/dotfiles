@@ -1,0 +1,22 @@
+theme = 'kanagawa'
+
+[editor]
+default-yank-register = "+"
+soft-wrap.enable = true
+
+[keys.normal]
+ret = ["open_below", "normal_mode"]
+t = "command_mode"
+# Atalho auxiliar: selecionar o arquivo inteiro (Alt+%)
+"A-%" = "select_all"
+# (: substitui todas as ocorrências da última busca (*) pelo texto digitado
+"(" = "@<A-%>s<ret>vc"
+
+[keys.select]
+t = "command_mode"
+
+[keys.normal.space]
+w = ":write"
+q = ":write-quit-all"
+# <leader>sf: definir a linguagem (filetype) do buffer, como no Vim
+s.f = "@:set-language "

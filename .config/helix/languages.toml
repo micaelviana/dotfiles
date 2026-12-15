@@ -1,0 +1,275 @@
+# O Helix não possui indentação global: cada linguagem é configurada aqui.
+# Equivalente ao Vim:
+#   set tabstop=2
+#   set softtabstop=2
+#   set shiftwidth=2
+#   set expandtab
+#   set autoindent   (o Helix já auto-indenta por padrão)
+#
+# `tab-width` = largura visual de um TAB (tabstop).
+# `unit = "  "` = o que é inserido ao indentar (expandtab + shiftwidth/softtabstop = 2).
+# Linguagens que exigem TAB de verdade (make, pkgbuild) ou usam gofmt (go) ficam de fora.
+
+[[language]]
+name = "c"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "cpp"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "c-sharp"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "java"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "kotlin"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "scala"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "swift"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "dart"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "javascript"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "typescript"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "jsx"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "tsx"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "vue"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "svelte"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "astro"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "python"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "ruby"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "php"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "lua"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "luau"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "perl"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "r"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "julia"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "rust"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "zig"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "nim"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "crystal"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "gleam"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "elixir"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "erlang"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "haskell"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "ocaml"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "clojure"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "scheme"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "common-lisp"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "elisp"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "bash"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "fish"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "elvish"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "nu"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "html"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "css"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "scss"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "json"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "jsonc"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "json5"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "yaml"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "toml"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "xml"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "ini"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "properties"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "markdown"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "latex"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "typst"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "sql"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "graphql"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "prisma"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "protobuf"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "thrift"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "hcl"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "nix"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "dockerfile"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "docker-compose"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "cmake"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "just"
+indent = { tab-width = 2, unit = "  " }
+
+[[language]]
+name = "solidity"
+indent = { tab-width = 2, unit = "  " }
