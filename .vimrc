@@ -106,13 +106,9 @@ inoremap<c-v> <esc>pa
 "go to normal mode
 nnoremap t :
 vnoremap t :
-"search text
-nnoremap ss /
 "select all
 nnoremap sa ggVG
 "search text in normal mode
-nnoremap ss /
-"set filetype
 nnoremap <leader>sf :set filetype=
 "increment/decrement
 nnoremap + <c-a>
