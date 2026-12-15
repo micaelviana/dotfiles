@@ -1,4 +1,4 @@
-theme = 'kanagawa'
+theme= "gruvbox-material"
 
 [editor]
 default-yank-register = "+"
@@ -8,12 +8,34 @@ soft-wrap.enable = true
 ret = ["open_below", "normal_mode"]
 t = "command_mode"
 # Atalho auxiliar: selecionar o arquivo inteiro (Alt+%)
+# , encerra o modo de cursores
 "A-%" = "select_all"
 # (: substitui todas as ocorrências da última busca (*) pelo texto digitado
 "(" = "@<A-%>s<ret>vc"
+# x/X/Del sem jogar pro clipboard (o "_x do Vim)
+x = "delete_char_forward"
+X = "delete_char_backward"
+del = "delete_char_forward"
 
 [keys.select]
 t = "command_mode"
+# x/X/Del no select: apaga a seleção sem jogar pro clipboard
+x = "delete_selection_noyank"
+X = "delete_selection_noyank"
+del = "delete_selection_noyank"
+# J/K: move as linhas selecionadas (macro via registrador m, sem tocar no clipboard)
+# ONLY working for one line
+J = "@\"md\"mpV"
+K = "@\"mdk\"mPV"
+
+[keys.insert]
+# Concluir a troca do "(": Ctrl+C todo terminal encaminha com o modificador;
+# Alt/Shift/Ctrl+Enter só quando o terminal (Herdr) repassa o modificador.
+# Enter puro continua inserindo quebra de linha.
+"C-c" = "normal_mode"
+"A-ret" = "normal_mode"
+"S-ret" = "normal_mode"
+"C-ret" = "normal_mode"
 
 [keys.normal.space]
 w = ":write"
